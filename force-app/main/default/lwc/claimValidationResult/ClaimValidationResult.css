@@ -1,0 +1,110 @@
+/* ===== ELECTRA navy header strip ===== */
+.electra-header {
+    background: #16325c;
+    color: #ffffff;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 0.5rem 0.5rem 0 0;
+    margin-bottom: -1px;
+}
+
+.electra-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.electra-name {
+    display: block;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    line-height: 1.2;
+}
+
+.electra-tagline {
+    display: block;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 10px;
+    line-height: 1.2;
+    margin-top: 2px;
+}
+
+.electra-badge {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 3px;
+    letter-spacing: 0.4px;
+    line-height: 1;
+    color: #ffffff;
+    white-space: nowrap;
+    flex-shrink: 0;
+    margin-left: 10px;
+}
+
+.electra-badge-issue   { background: #ba0517; }
+.electra-badge-success { background: #2e844a; }
+/* ===== end of header ===== */
+
+
+/* ===== Original working CSS below — unchanged ===== */
+.validation-card {
+    --slds-c-card-radius-border: 0.5rem;
+}
+
+.banner {
+    border-radius: 0.25rem;
+    color: #fff;
+    display: flex;
+    align-items: flex-start;
+    line-height: 1.4;
+}
+
+.banner-success { background-color: #2e844a; }
+.banner-warning { background-color: #ba0517; }
+
+.section {
+    border: 1px solid #dddbda;
+    border-radius: 0.25rem;
+    margin-bottom: 0.75rem;
+    overflow: hidden;
+}
+
+.section-header {
+    background-color: #16325c;
+    color: #fff;
+    display: flex;
+    align-items: center;
+}
+
+.section-header lightning-icon {
+    --sds-c-icon-color-foreground-default: #fff;
+    --slds-c-icon-color-foreground-default: #fff;
+}
+
+.issue-list {
+    list-style: none;
+    margin: 0;
+    padding: 0.5rem 0.75rem;
+    background-color: #fafaf9;
+}
+
+.issue-item {
+    display: flex;
+    align-items: flex-start;
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #e5e5e5;
+    line-height: 1.45;
+    color: #181818;
+}
+
+.issue-item:last-child { border-bottom: none; }
+
+.issue-item lightning-icon {
+    flex-shrink: 0;
+    margin-top: 0.15rem;
+}
